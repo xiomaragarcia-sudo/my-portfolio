@@ -11,7 +11,7 @@ export default function NavLink({ href, children }: { href: string; children: Re
     <Link
       href={href}
       aria-current={active ? 'page' : undefined}
-      className={`rounded-full px-3 py-2 text-sm font-medium transition sm:px-4 ${
+      className={`whitespace-nowrap rounded-full px-2 py-2 text-xs font-medium transition min-[400px]:px-2.5 sm:px-4 sm:text-sm ${
         active
           ? 'bg-cinna-600 text-white shadow-md shadow-cinna-600/25'
           : 'text-cinna-800 hover:bg-cinna-100 hover:text-cinna-600'

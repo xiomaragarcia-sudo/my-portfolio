@@ -63,3 +63,8 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .animate-float, .animate-float-slow { animation: none; }
 }
+
+/* Menú fijo: más opaco para que el contenido no se lea por detrás al hacer scroll */
+.glass.glass-nav {
+  background: rgb(255 255 255 / 0.96);
+}
